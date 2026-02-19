@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grand Wedding</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Temple Bell -->
+<audio id="bellSound">
+  <source src="temple-bell.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Invitation Screen -->
+<div id="inviteScreen">
+  <div class="invite-card">
+    <h1 id="welcomeText">You Are Invited 💌</h1>
+    <h2>Thejasri & Naveen Kumar</h2>
+    <button onclick="openInvite()">Open Invitation</button>
+  </div>
+</div>
+
+<!-- Language Toggle -->
+<div class="language-toggle">
+  <button onclick="setEnglish()">English</button>
+  <button onclick="setTamil()">தமிழ்</button>
+</div>
+
+<!-- Floating Hearts -->
+<div class="hearts"></div>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>Thejasri ❤️ Naveen Kumar</h1>
+  <p class="date">March 10, 2026</p>
+  <div id="countdown"></div>
+</section>
+
+<!-- Details -->
+<section class="details reveal">
+  <h2>Wedding Details</h2>
+  <p><strong>Date:</strong> March 10, 2026</p>
+  <p><strong>Venue:</strong> Vellore Grand Hall</p>
+</section>
+
+<!-- Slideshow Gallery -->
+<section class="gallery reveal">
+  <h2>Our Moments</h2>
+  <div class="slideshow">
+    <img class="slides" src="photo1.jpg">
+    <img class="slides" src="photo2.jpg">
+    <img class="slides" src="photo3.jpg">
+  </div>
+</section>
+
+<!-- RSVP -->
+<section class="rsvp reveal">
+  <h2>RSVP</h2>
+  <form id="rsvpForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <select required>
+      <option value="">Will you attend?</option>
+      <option>Yes</option>
+      <option>No</option>
+    </select>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="responseMessage"></p>
+</section>
+
+<!-- Fireworks -->
+<canvas id="fireworks"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
